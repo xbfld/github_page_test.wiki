@@ -33,7 +33,8 @@ defaults:
     scope:
       path: "" # an empty string here means all files in the project
     values:
-      layout: "default"```
+      layout: "default"
+```
 
 명시적으로 layout을 설정하지 않을 경우에는 아무런 layout 없이 기본적인 Markdown 형태로 렌더링 된다. 따라서 _config.yml에서 default.html가 기본 layout으로 적용되도록 설정해주어야 한다.
 
