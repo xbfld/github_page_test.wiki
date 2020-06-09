@@ -6,8 +6,8 @@ layout: <원하는 layout>
 ---
 ```
 
-## 각 page의 layout은 _layouts/에 존재하는 양식에 대해서만 사용 가능하다.
-
+## layout의 위치
+각 page의 layout은 _layouts/에 존재하는 양식에 대해서만 사용 가능하다.
 예를 들어 github page에서 적용 가능한 테마로 cayman이 있다. 테마는 다음과 같이 설정해 적용할 수 있다.
 
 _config.yml
@@ -24,7 +24,8 @@ layout: default
 ---
 ```
 
-## 기본 layout을 default.html로 설정하는 법
+## 기본 layout 설정하기
+site에 걸쳐 default.html를 기본 layout으로 설정하고 싶다면 다음과 같이 _config.yml를 작성하면 된다.
 
 _config.yml
 ```yml
