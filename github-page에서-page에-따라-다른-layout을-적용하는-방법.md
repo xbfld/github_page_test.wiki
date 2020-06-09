@@ -12,10 +12,12 @@ layout: <원하는 layout>
 
 _config.yml
 ```yml
-theme: jekyll-theme-cayman```
+theme: jekyll-theme-cayman
+```
 
 cayman 테마의 원본 저장소([pages-themes/cayman](https://github.com/pages-themes/cayman))를 확인해보면
-_layouts/default.html 파일을 발견할 수 있다. 따라서 해당 layout을 적용해 page를 작성한다면 다음과 같이 전문을 설정하면 된다.
+[_layouts/default.html](https://github.com/pages-themes/cayman/blob/master/_layouts/default.html) 파일을 발견할 수 있다. 따라서 해당 layout을 적용해 page를 작성한다면 다음과 같이 전문을 설정하면 된다.
+
 ```md
 ---
 layout: default
